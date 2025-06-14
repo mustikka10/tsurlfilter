@@ -18,7 +18,7 @@
     "consola": "^3.2.3",
     "console-table-printer": "^2.12.0",
     "date-fns": "^2.30.0",
-    "esbuild": "^0.19.12",
+    "esbuild": "^0.25.0",
     "lodash": "4.17.21",
     "markdown-table": "^3.0.3",
     "node-fetch": "^3.3.2",
