@@ -65,7 +65,7 @@
     "markdownlint": "^0.31.1",
     "markdownlint-cli": "^0.37.0",
     "rimraf": "^5.0.5",
-    "rollup": "^3.29.4",
+    "rollup": "^4.22.4",
     "rollup-plugin-dts": "^6.0.2",
     "rollup-plugin-node-externals": "^6.1.1",
     "tsx": "^4.19.3",
