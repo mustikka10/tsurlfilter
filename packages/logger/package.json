@@ -58,7 +58,7 @@
         "eslint-plugin-import": "^2.25.2",
         "eslint-plugin-jsdoc": "^48.2.1",
         "rimraf": "^5.0.5",
-        "rollup": "^4.13.0",
+        "rollup": "^3.30.0",
         "tslib": "^2.6.2",
         "tsx": "^4.19.3",
         "typescript": "^5.4.2",
