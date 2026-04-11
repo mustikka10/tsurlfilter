@@ -155,7 +155,7 @@
         "fake-indexeddb": "^6.0.0",
         "lint-staged": "13.2.2",
         "rimraf": "5.0.1",
-        "rollup": "^4.28.0",
+        "rollup": "^3.30.0",
         "rollup-plugin-cleanup": "^3.2.1",
         "rollup-plugin-dts": "^6.0.2",
         "rollup-plugin-node-externals": "^7.1.3",
